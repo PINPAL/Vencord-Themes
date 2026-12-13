@@ -8,3 +8,8 @@ ul[aria-label="Direct Messages"] {
         display: none !important;
     }
 }
+
+/* Hide Quest's in "Now Playing Column" */
+.nowPlayingColumn_zrUwGA > .refresh-active-now .questCardContextMenuTrigger_-7KzVR > .body_o3hXTo {
+    display: none;
+}
