@@ -4,12 +4,84 @@ ul[aria-label="Direct Messages"] {
 	/* "Shop" */
     li:has(> div > a[href="/shop"]),
 	/* "Quests" */
-    li:has(> div > a[href="/quest-home"]) {	
-        display: none !important;
-    }
+    li:has(> div > a[href="/quest-home"]) {
+		display: none !important;
+	}
 }
 
 /* Hide Quest's in "Now Playing Column" */
-.nowPlayingColumn_zrUwGA > .refresh-active-now .questCardContextMenuTrigger_-7KzVR > .body_o3hXTo {
-    display: none;
+.nowPlayingColumn_zrUwGA > .refresh-active-now .questCardContextMenuTrigger_-7KzVR .wrapper_vVEhpw {
+	padding: 16px;
+
+	> .foreground_vVEhpw {
+		display: grid;
+		grid-template-columns: 32px minmax(20px, auto) max-content;
+		grid-gap: 12px;
+		align-items: center;
+
+		> .header_vVEhpw {
+			display: contents;
+
+			> .gameTile_vVEhpw {
+				height: 32px;
+				width: 32px;
+			}
+
+			.headerCopy_vVEhpw {
+				gap: 0;
+
+				> h2 {
+					display: none;
+				}
+				> .body-xs\/medium_RAOoio {
+					font-size: 0;
+					line-height: 0;
+					overflow: hidden;
+
+					> .anchor_R6ReNl {
+						color: var(--text-default);
+						font-family: var(--font-primary);
+						font-size: 14px;
+						font-weight: 600;
+						line-height: 1.2857142857142858;
+						display: block;
+						text-wrap: nowrap;
+						overflow: hidden;
+						text-overflow: ellipsis;
+					}
+				}
+
+				&::after {
+					content: "Playing a Quest";
+					color: var(--text-muted);
+					font-family: var(--font-primary);
+					font-size: 12px;
+					font-weight: 400;
+					line-height: 1.3333333333333333;
+					text-wrap: nowrap;
+					overflow: hidden;
+					text-overflow: ellipsis;
+				}
+			}
+		}
+
+		> .ctas_vVEhpw {
+			display: contents;
+
+			> button.secondary_F7qvhY {
+				display: none;
+			}
+			> .primaryButtonWrapper_vVEhpw .primary_F7qvhY {
+				background-color: var(--control-secondary-background-default);
+				border-color: var(--control-secondary-border-default);
+				color: var(--control-secondary-text-default);
+				
+				&:hover {
+					background-color: var(--control-secondary-background-hover);
+					border-color: var(--control-secondary-border-hover);
+					color: var(--control-secondary-text-hover);
+				}
+			}
+		}
+	}
 }
